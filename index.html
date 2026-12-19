@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gilchrist Fohungo – Étudiant en systèmes informatiques</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<nav aria-label="Navigation principale">
+  <a class="brand" href="#accueil" aria-label="Accueil">
+    <img src="images/logo.svg" alt="" width="34" height="34">
+    <span>Gilchrist</span>
+  </a>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-controls="site-links" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="links" id="site-links">
+    <a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+    <button id="theme" type="button" aria-label="Changer de thème"><i class="fa-solid fa-moon"></i></button>
+  </div>
+</nav>
+
+<main id="accueil">
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="badge"><i></i>Disponible pour un stage</span>
+    <h1>Salut, je suis <span class="grad">Gilchrist Fohungo</span></h1>
+    <div class="type" id="type" aria-label="Étudiant en systèmes informatiques et logiciels"></div>
+    <p class="lead">Je transforme des idées en applications web complètes, du design jusqu’à la base de données, depuis le Bénin.</p>
+    <div class="btns"><a class="btn main" href="#projets"><i class="fa-solid fa-folder-open"></i>Voir mes projets</a><a class="btn" href="#contact"><i class="fa-regular fa-envelope"></i>Me contacter</a></div>
+    <div class="stats"><div><b>1</b><span>projet réalisé</span></div><div><b>L2</b><span>systèmes informatiques</span></div><div><b>4</b><span>langages web</span></div></div>
+  </div>
+  <div class="pic">
+    <div class="ring"></div>
+    <div class="photo"><!-- Pour ta photo : remplace le logo par <img src="ma-photo.jpg" alt="Gilchrist Fohungo"> -->
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="avatar-gradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs><path d="M34 24A13 13 0 1 0 36 37H24" fill="none" stroke="url(#avatar-gradient)" stroke-width="6"/><path d="M45 47V18H58M45 32H55" fill="none" stroke="url(#avatar-gradient)" stroke-width="6"/><circle cx="55" cy="47" r="4" fill="#FF5CA8"/></svg>
+    </div>
+    <span class="chip c1"><i class="fa-brands fa-html5"></i> HTML</span><span class="chip c2"><i class="fa-brands fa-js"></i> JavaScript</span><span class="chip c3"><i class="fa-brands fa-php"></i> PHP</span><span class="chip c4"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+  </div>
+</div></div>
+
+<section id="apropos"><div class="wrap">
+  <div class="sh rv"><h2>À <span class="grad">propos</span></h2><p>Qui je suis et ce que j’aime construire.</p></div>
+  <div class="about">
+    <div class="glass rv"><h3>Mon histoire</h3>
+      <p>Je suis étudiant béninois en deuxième année de licence, spécialité systèmes informatiques et logiciels.</p>
+      <p>Je code des applications complètes : tourisme, vote en ligne, vente de tickets wifi, gestion de restaurant.</p></div>
+    <div class="glass rv"><h3>Ma méthode</h3>
+      <p>Je pars d’un besoin réel, puis j’écris le cahier des charges, je dessine les diagrammes UML et les maquettes, et seulement après je code.</p>
+      <p>En parallèle, j’apprends l’électronique avec Arduino et la cybersécurité sur TryHackMe.</p></div>
+  </div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+  <div class="sh rv"><h2>Mes <span class="grad">compétences</span></h2><p>Les outils que j’utilise pour construire mes applications.</p></div>
+  <div class="grid3">
+    <div class="glass sk rv"><div class="ico"><i class="fa-solid fa-code"></i></div><h3>Développement web</h3><p>Interfaces et logique côté serveur.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li></ul></div>
+    <div class="glass sk rv"><div class="ico"><i class="fa-solid fa-pen-ruler"></i></div><h3>Conception</h3><p>Réfléchir avant de coder.</p><ul class="tags"><li>Cahier des charges</li><li>UML</li><li>Figma</li></ul></div>
+    <div class="glass sk rv"><div class="ico"><i class="fa-solid fa-rocket"></i></div><h3>J’apprends</h3><p>Ce que j’explore en ce moment.</p><ul class="tags"><li>Arduino</li><li>Cybersécurité</li><li>Laravel</li><li>Flutter</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projets"><div class="wrap">
+  <div class="sh rv"><h2>Mes <span class="grad">projets</span></h2><p>Des applications pensées pour des usages réels.</p></div>
+  <div class="grid3" id="projects">
+    <article class="glass pj rv"><div class="ban" style="background:linear-gradient(135deg,#7C5CFF,#FF5CA8)"><i class="fa-solid fa-check-to-slot"></i></div><div class="in"><h3>QuickVote 229</h3><p>Plateforme de vote en ligne destinée aux écoles, associations et entreprises.</p><ul class="tags"><li>PHP</li><li>JavaScript</li><li>CSS</li></ul></div></article>
+  </div>
+</div></section>
+
+<section id="parcours"><div class="wrap">
+  <div class="sh rv"><h2>Mon <span class="grad">parcours</span></h2></div>
+  <div class="tl">
+    <div class="glass rv"><h3>Licence 2, systèmes informatiques et logiciels</h3><p>Programmation, conception logicielle, bases de données et électronique, au Bénin.</p></div>
+    <div class="glass rv"><h3>Projets personnels et de groupe</h3><p>Création d’applications web complètes, du cahier des charges à la mise en ligne.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="sh rv"><h2>Travaillons <span class="grad">ensemble</span></h2><p>Un stage, une collaboration, une idée d’application ?</p></div>
+  <div class="ct glass rv">
+    <div>
+      <h3>Mes coordonnées</h3>
+      <p><i class="fa-solid fa-phone"></i> <a href="tel:+2290191569720">0191569720</a></p>
+      <p><i class="fa-solid fa-location-dot"></i> Porto-Novo, Bénin</p>
+      <div class="social-links">
+        <a class="social-link google-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=gfohungo@gmail.com" target="_blank" rel="noopener" aria-label="Envoyer un e-mail à Gilchrist via Gmail">
+          <svg viewBox="0 0 24 24" role="img" aria-hidden="true">
+            <path fill="#4285F4" d="M21.6 12.23c0-.71-.06-1.4-.18-2.05H12v3.88h5.38a4.61 4.61 0 0 1-2 3.03v2.52h3.24c1.9-1.75 2.98-4.33 2.98-7.38z"/>
+            <path fill="#34A853" d="M12 22c2.7 0 4.96-.9 6.62-2.42l-3.24-2.52c-.9.6-2.05.96-3.38.96-2.6 0-4.81-1.76-5.6-4.13H3.05v2.6A10 10 0 0 0 12 22z"/>
+            <path fill="#FBBC05" d="M6.4 13.89a6.02 6.02 0 0 1 0-3.78v-2.6H3.05a10 10 0 0 0 0 8.98l3.35-2.6z"/>
+            <path fill="#EA4335" d="M12 6.02c1.47 0 2.79.51 3.83 1.5l2.87-2.87A9.62 9.62 0 0 0 12 2a10 10 0 0 0-8.95 5.51l3.35 2.6A6.01 6.01 0 0 1 12 6.02z"/>
+          </svg>
+        </a>
+        <a class="social-link linkedin-link" href="https://www.linkedin.com/in/gilchrist-fohungo-860291387" target="_blank" rel="noopener" aria-label="Voir le profil LinkedIn de Gilchrist"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer>© <span id="an">2026</span> Gilchrist Fohungo</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

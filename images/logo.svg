@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo GF">
+  <defs>
+    <linearGradient id="logo-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#logo-gradient)"/>
+  <path d="M34 24A13 13 0 1 0 36 37H24" fill="none" stroke="#fff" stroke-width="6"/>
+  <path d="M45 47V18H58M45 32H55" fill="none" stroke="#fff" stroke-width="6"/>
+  <circle cx="55" cy="47" r="4" fill="#FF5CA8"/>
+</svg>
